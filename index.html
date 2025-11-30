@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light">
+  <div class="app">
+    <div class="card main">
+      <div class="title">
+        <h1>General Expense Tracker</h1>
+        <div class="meta">Professional Accounting Style</div>
+      </div>
+
+      <div class="balance-wrap">
+        <div class="balance-left">
+          <small>Your Balance</small>
+          <strong id="balance">Rs0.00</strong>
+        </div>
+
+        <div class="summary">
+          <div class="chip">
+            <small class="muted">Income</small>
+            <div id="money-plus">+Rs0.00</div>
+          </div>
+          <div class="chip">
+            <small class="muted">Expense</small>
+            <div id="money-minus">-Rs0.00</div>
+   
+</div>
+      </div>
+
+      <div class="history">
+        <h3>History</h3>
+        <div class="transactions" id="list"></div>
+      </div>
+
+    </div>
+
+    <div class="card side">
+      <div class="flex space-between align-center">
+        <h3>Add Transaction</h3>
+        <div class="flex">
+          <button id="themeToggle" class="btn-icon" title="Toggle theme">🌙</button>
+          <button id="clearAll" class="btn-icon" title="Clear all data">🗑️</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="text">Text</label>
+        <input id="text" type="text" placeholder="e.g. Thread purchase" />
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Amount (negative = expense)</label>
+        <input id="amount" type="number" placeholder="e.g. -250 or 1200" />
+      </div>
+
+      <div class="form-group">
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="General">General</option>
+          <option value="Materials">Materials</option>
+          <option value="Labor">Labor</option>
+          <option value="Sales">Sales</option>
+        </select>
+      </div>
+
+      <button id="addTx" class="add-btn">Add Transaction</button>
+
+      <hr class="divider">
+
+      <div>
+        <h4>Quick Stats</h4>
+        <div class="flex space-between" >
+          <div class="muted">Transactions</div>
+          <div id="count">0</div>
+        </div>
+        <div class="flex space-between">
+          <div class="muted">Net</div>
+          <div id="net">Rs0.00</div>
+        </div>
+      </div>
+
+      <div  class="muted">Data saved locally in your browser (LocalStorage).</div>
+    </div>
+  </div>
+
+  <button class="fab" id="fab">＋</button>
+  
+  <script src="app.js"></script>
+    
+</body>
+</html>
